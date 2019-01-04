@@ -1,4 +1,4 @@
-Welcome to the certmagic wiki!
+Welcome to the CertMagic wiki!
 
 Right now, most of the important knowledge is in the README and the godoc:
 
