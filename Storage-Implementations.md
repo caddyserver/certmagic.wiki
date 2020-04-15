@@ -12,3 +12,4 @@ This table gives the link to each implementation, along with what it uses for it
 | **[Caddy-TLSConsul](https://github.com/pteich/caddy-tlsconsul)**  |  Consul K/V |  Consul  | `consul`
 | **[magicstorage - S3Storage](https://github.com/securityclippy/magicstorage)**  |  S3 |  AWS  | `S3`
 | **[Caddy-TLSRedis](https://github.com/gamalan/caddy-tlsredis)**  |  Redis |  Redis  | `redis`
+| **[badgerstorage](https://github.com/oyato/certmagic-badgerstorage)**  |  [Badger](https://github.com/dgraph-io/badger) | [Badger v2](https://github.com/dgraph-io/badger) |
