@@ -1,11 +1,8 @@
-Welcome to the CertMagic wiki!
+Welcome to the CertMagic wiki! This is for developers who are looking to use, extend, patch, or integrate with CertMagic.
 
 Right now, most of the important knowledge is in the README and the godoc:
 
-- https://github.com/mholt/certmagic/blob/master/README.md
-- https://godoc.org/github.com/mholt/certmagic
+- https://github.com/caddyserver/certmagic/blob/master/README.md
+- https://pkg.go.dev/github.com/caddyserver/certmagic
 
-But as usage of the library expands, we'll fill in the wiki more. This wiki is open for editing and improvement.
-
-- **[View list of known storage implementations](https://github.com/mholt/certmagic/wiki/Storage-Implementations)**
-- **[View list of projects using CertMagic](https://github.com/mholt/certmagic/wiki/Powered-by-CertMagic)**
+Please see the navigation on the right (or below, if mobile) to browse this wiki.
