@@ -17,3 +17,4 @@ This table gives the link to each implementation, along with what it uses for it
 | **[Generic S3](https://github.com/thomersch/certmagic-generic-s3)** | S3 (w/ optional client-side encryption using secretbox) | Any S3-alike provider |  |
 | **[Certmagic S3](https://github.com/ss098/certmagic-s3)**  | S3 Compatible Storage | S3 Compatible Storage, Redis as a cluster lock ||
 | **[certmagic-storage-crdb](https://github.com/maragudk/certmagic-storage-crdb)**  | [CockroachDB](https://www.cockroachlabs.com) (SQL) | CockroachDB ||
+| **[CertMagic SQL Storage](https://github.com/travisjeffery/certmagic-sqlstorage)** | SQL storage| RDB like Postgres |
