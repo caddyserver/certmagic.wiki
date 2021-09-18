@@ -15,6 +15,6 @@ This table gives the link to each implementation, along with what it uses for it
 | **[badgerstorage](https://github.com/oyato/certmagic-badgerstorage)**  |  [Badger](https://github.com/dgraph-io/badger) | [Badger v2](https://github.com/dgraph-io/badger) |
 | **[DynamoDB](https://github.com/silinternational/certmagic-storage-dynamodb)** | Amazon DynamoDB | AWS | `dynamodb` |
 | **[Generic S3](https://github.com/thomersch/certmagic-generic-s3)** | S3 (w/ optional client-side encryption using secretbox) | Any S3-alike provider |  |
-| **[Certmagic S3](https://github.com/ss098/certmagic-s3)**  | S3 Compatible Storage | S3 Compatible Storage, Redis as a cluster lock | `S3` `Redis` |
+| **[Certmagic S3](https://github.com/ss098/certmagic-s3)**  | S3 Compatible Storage | S3 Compatible Storage | `S3` |
 | **[certmagic-storage-crdb](https://github.com/maragudk/certmagic-storage-crdb)**  | [CockroachDB](https://www.cockroachlabs.com) (SQL) | CockroachDB ||
 | **[CertMagic SQL Storage](https://github.com/travisjeffery/certmagic-sqlstorage)** | SQL storage| RDB like Postgres |
