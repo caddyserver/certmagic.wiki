@@ -11,6 +11,7 @@ This table gives the link to each implementation, along with what it uses for it
 | **[FileStorage](https://godoc.org/github.com/mholt/certmagic#FileStorage)**<br>(default) | File system | A folder with read+write permissions |   |
 | **[Caddy-TLSConsul](https://github.com/pteich/caddy-tlsconsul)**  |  Consul K/V |  Consul  | `consul`
 | **[magicstorage - S3Storage](https://github.com/securityclippy/magicstorage)**  |  S3 |  AWS  | `S3`
+| **[S3Store](https://github.com/aymanbagabas/s3store)**  |  S3 |  AWS v2  | `S3`
 | **[Caddy-TLSRedis](https://github.com/gamalan/caddy-tlsredis)**  |  Redis |  Redis  | `redis`
 | **[badgerstorage](https://github.com/oyato/certmagic-badgerstorage)**  |  [Badger](https://github.com/dgraph-io/badger) | [Badger v2](https://github.com/dgraph-io/badger) |
 | **[DynamoDB](https://github.com/silinternational/certmagic-storage-dynamodb)** | Amazon DynamoDB | AWS | `dynamodb` |
