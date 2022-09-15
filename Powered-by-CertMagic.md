@@ -4,3 +4,4 @@ Does your online service run on CertMagic? Post a link to it here!
 
 - Caddy: https://caddyserver.com
 - Relica: https://relicabackup.com
+- redirect.pizza: https://redirect.pizza
