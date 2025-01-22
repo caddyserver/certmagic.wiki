@@ -14,6 +14,7 @@ This table gives the link to each implementation, along with what it uses for it
 | **[S3Store](https://github.com/aymanbagabas/s3store)**  |  S3 |  AWS v2  |
 | **[caddy-storage-redis](https://github.com/pberkel/caddy-storage-redis)**  |  Redis |  Redis  |
 | **[badgerstorage](https://github.com/oyato/certmagic-badgerstorage)**  |  [Badger](https://github.com/dgraph-io/badger) | [Badger v2](https://github.com/dgraph-io/badger) |
+| **[DDBCertStorage](https://github.com/twharmon/ddbcertstorage)** | Amazon DynamoDB | AWS |
 | **[DynamoDB](https://github.com/silinternational/certmagic-storage-dynamodb)** | Amazon DynamoDB | AWS |
 | **[Generic S3](https://github.com/thomersch/certmagic-generic-s3)** | S3 (w/ optional client-side encryption using secretbox) | Any S3-alike provider |
 | **[Certmagic S3](https://github.com/ss098/certmagic-s3)**  | S3 Compatible Storage | S3 Compatible Storage |
