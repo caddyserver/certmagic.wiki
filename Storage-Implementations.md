@@ -22,3 +22,4 @@ This table gives the link to each implementation, along with what it uses for it
 | **[certmagic-mongodb](https://github.com/gumlet/certmagic-mongodb)**  | [MongoDB](https://www.mongodb.com) | MongoDB |
 | **[CertMagic SQL Storage](https://github.com/travisjeffery/certmagic-sqlstorage)** | SQL storage| RDB like Postgres |
 | **[NATS KV](https://github.com/HeavyHorst/certmagic-nats)** | NATS Key/Value Store | Jetstream enabled Nats cluster/installation |
+| **[certmagic-sqlstorage](https://github.com/yroc92/postgres-storage)** | PostgreSQL | PostgreSQL |
