@@ -24,3 +24,4 @@ This table gives the link to each implementation, along with what it uses for it
 | **[NATS KV](https://github.com/HeavyHorst/certmagic-nats)** | NATS Key/Value Store | Jetstream enabled Nats cluster/installation |
 | **[certmagic-sqlstorage](https://github.com/yroc92/postgres-storage)** | PostgreSQL | PostgreSQL |
 | **[certmagic-azureblob](https://github.com/WebedMJ/certmagic-azureblob)** | Azure Blob Storage | Azure general-purpose v2 storage account
+| **[pgxmagic](https://github.com/iamcalledrob/pgxmagic)** | Postgres via [pgx](https://github.com/jackc/pgx) driver | Existing pgxpool connection pool
