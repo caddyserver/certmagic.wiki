@@ -23,5 +23,6 @@ This table gives the link to each implementation, along with what it uses for it
 | **[CertMagic SQL Storage](https://github.com/travisjeffery/certmagic-sqlstorage)** | SQL storage| RDB like Postgres |
 | **[NATS KV](https://github.com/HeavyHorst/certmagic-nats)** | NATS Key/Value Store | Jetstream enabled Nats cluster/installation |
 | **[certmagic-sqlstorage](https://github.com/yroc92/postgres-storage)** | PostgreSQL | PostgreSQL |
-| **[certmagic-azureblob](https://github.com/WebedMJ/certmagic-azureblob)** | Azure Blob Storage | Azure general-purpose v2 storage account
-| **[pgxmagic](https://github.com/iamcalledrob/pgxmagic)** | Postgres via [pgx](https://github.com/jackc/pgx) driver | Existing pgxpool connection pool
+| **[certmagic-azureblob](https://github.com/WebedMJ/certmagic-azureblob)** | Azure Blob Storage | Azure general-purpose v2 storage account |
+| **[pgxmagic](https://github.com/iamcalledrob/pgxmagic)** | Postgres via [pgx](https://github.com/jackc/pgx) driver | Existing pgxpool connection pool |
+| **[certmagic-sqlite](https://github.com/rsclarke/certmagic-sqlite)** | SQLite | read+write permissions to database on disk |
